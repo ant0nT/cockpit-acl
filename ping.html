@@ -3,12 +3,16 @@
 <head>
     <title>Pinger</title>
     <meta charset="utf-8">
+    <link rel="stylesheet" href="./css/w3.css">
+    <link rel="stylesheet" href="./css/split.css">
+
     <script src="../base1/cockpit.js"></script>
 </head>
 <body>
     <main tabindex="-1">
         <section>
-            <div>
+            <div class="split left w3-container">
+                <button id="darkThemeButton" class="w3-button w3-light-grey">Toggle dark mode</button>
                 <div>
                     <label for="path">path</label>
                     <input id="path" value="/">
@@ -21,9 +25,20 @@
                     <pre id="output_ls"></pre>
                 </div>
             </div>
+
+            <div class="split right w3-container">
+                <div>
+                    <span id="result_passwd"></span>
+                </div>
+                <div>
+                    <pre id="output_passwd"></pre>
+                </div>
+            </div>
         </section>
     </main>
 
     <script src="pinger.js"></script>
+
 </body>
 </html>
+
